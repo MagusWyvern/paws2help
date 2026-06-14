@@ -16,11 +16,11 @@
     "vue-router": "^4.6.4"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.2.1",
+    "@vitejs/plugin-vue": "^6.0.7",
     "@vue/test-utils": "^2.0.2",
-    "jsdom": "^20.0.0",
+    "jsdom": "^29.1.1",
     "leaflet": "^1.9.2",
-    "vite": "^6.0.11",
-    "vitest": "^3.0.5"
+    "vite": "^8.0.16",
+    "vitest": "^4.1.8"
   }
 }
